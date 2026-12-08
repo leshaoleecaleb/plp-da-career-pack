@@ -37,7 +37,7 @@ Cleaned sales and agent data and analysed business performance using Python and 
 
 - **GitHub:** https://github.com/leshaoleecaleb
 - **Pinned Repositories:** Available on my GitHub profile.
-- **LinkedIn Capstone Post:** [Add LinkedIn post URL here]
+- **LinkedIn Capstone Post:- **LinkedIn Capstone Post:** https://www.linkedin.com/posts/caleb-leshao-a53a7a417_dataanalytics-python-sql-share-7536074317206482944-yQ0-
 
 ## Career Objective
 
