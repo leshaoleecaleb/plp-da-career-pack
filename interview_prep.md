@@ -471,25 +471,27 @@ The project helped me understand customer analytics, A/B testing, and statistica
 
 ## PART 8: BEHAVIOURAL INTERVIEW QUESTIONS
 
-### 51. Tell me about a difficult problem you solved.
+### 51. Tell me about a difficult problem you solved. (STAR Story 1)
 
 **Suya Nangabo (Interviewer):** Tell me about a difficult problem you solved.
 
-**Caleb Leshao (Interviewee):** During my Data Analytics training, I worked on a sales project that required cleaning data with quality issues.
+**Caleb Leshao (Interviewee):**
 
-I used Python Pandas to identify duplicates, investigate missing values, and correct inconsistent information. I also used SQL to analyse the cleaned data.
+- **Situation:** During my Data Analytics training, I worked on a sales analysis project with duplicate records, missing values, and inconsistent data.
+- **Task:** My responsibility was to clean the dataset and prepare it for accurate analysis.
+- **Action:** I used Python Pandas to identify duplicates, investigate missing values, and correct inconsistencies. I then used SQL to analyse the cleaned data.
+- **Result:** I prepared a cleaner dataset and generated useful sales insights that could support better decision-making.
 
-As a result, I prepared a cleaner dataset and generated useful sales insights.
-
-### 52. Tell me about a time you worked towards a challenging goal.
+### 52. Tell me about a time you worked towards a challenging goal. (STAR Story 2)
 
 **Suya Nangabo (Interviewer):** Tell me about a time you worked towards a challenging goal.
 
-**Caleb Leshao (Interviewee):** During my analytics training, I was required to complete an end-to-end Student Performance Analytics capstone.
+**Caleb Leshao (Interviewee):**
 
-I divided the work into stages and used Python, Pandas, SQL, and Looker Studio to clean, analyse, and present the data.
-
-I completed an analysis involving 12,000 academic records and produced a dashboard showing the findings.
+- **Situation:** During my analytics training, I was assigned an end-to-end Student Performance Analytics capstone involving 12,000 academic records.
+- **Task:** I needed to clean the data, analyse student performance, and communicate the findings clearly.
+- **Action:** I divided the work into stages and used Python, Pandas, SQL, statistical analysis, and Looker Studio to complete the project.
+- **Result:** I completed the analysis and produced a dashboard presenting key findings, including an average academic performance score of 65.66 and a record-level pass rate of 95.50%.
 
 ### 53. How do you handle pressure and deadlines?
 
